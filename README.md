@@ -1,4 +1,4 @@
-# Oi! Eu sou Kdubsb
+# Oi! Eu sou o Carlos Eduardo Nascimento (Kdubsb)
 
 Bem-vindo ao meu perfil do GitHub! Sou um desenvolvedor apaixonado e entusiasta de IA explorando a interseção entre engenharia de software e aplicações de inteligência artificial.
 
